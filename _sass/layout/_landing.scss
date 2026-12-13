@@ -93,9 +93,9 @@ $landing-head-font: "Open Sans", $sans-serif;
 .landing-banner {
   padding: 2em 0;
   background:
-    radial-gradient(ellipse at 20% 30%, rgba(255, 255, 255, 0.06), transparent 60%),
-    radial-gradient(ellipse at 80% 70%, rgba(120, 160, 210, 0.10), transparent 55%),
-    linear-gradient(160deg, #1f2b3d 0%, #2c3b52 45%, #1a2433 100%);
+    linear-gradient(160deg, rgba(20, 30, 46, 0.55) 0%, rgba(30, 44, 66, 0.35) 50%, rgba(16, 24, 38, 0.6) 100%),
+    url("../../images/math-background.jpg") center 20% / cover no-repeat,
+    #182232;
 
   &__row {
     display: grid;
@@ -198,12 +198,24 @@ $landing-head-font: "Open Sans", $sans-serif;
     }
   }
 
+  &__photo {
+    display: flex;
+    justify-content: center;
+
+    @include breakpoint($medium) {
+      justify-content: flex-end;
+    }
+  }
+
   &__photo img,
   &__placeholder {
     width: 100%;
-    aspect-ratio: 19 / 10;
+    max-width: 340px;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: center top;
     display: block;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
   }
 
   &__placeholder {
@@ -219,11 +231,12 @@ $landing-head-font: "Open Sans", $sans-serif;
 /* Textured content sections */
 .landing-body {
   padding: 2.5em 0 3em;
-  background-color: #2d4566;
+  background-color: #1d3150;
   background-image:
-    repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.05) 0 2px, transparent 2px 38px),
-    repeating-linear-gradient(118deg, rgba(0, 0, 0, 0.12) 0 18px, transparent 18px 90px),
-    linear-gradient(120deg, #1d3150 0%, #3a5b82 35%, #6f8db0 55%, #2f4b70 75%, #1b2c48 100%);
+    linear-gradient(120deg, rgba(22, 40, 68, 0.86) 0%, rgba(44, 72, 108, 0.78) 45%, rgba(22, 40, 68, 0.88) 100%),
+    url("../../images/math-background.jpg");
+  background-size: 100% 100%, 900px auto;
+  background-repeat: no-repeat, repeat;
   color: #fff;
   font-family: $landing-head-font;
 
