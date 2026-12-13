@@ -1,31 +1,41 @@
 ---
 permalink: /
-title: "About me"
-author_profile: true
+title: "Home"
+layout: landing
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
+hero:
+  - "Sampson Owusu"
+  - "Ph.D. Student, Applied and Industrial Mathematics"
+  - "Department of Mathematics"
+  - "New Mexico Tech"
+  - "Email: samowusu610(at)gmail.com"
 ---
 
-I am a Ph.D. student in Mathematics (Applied and Industrial Mathematics) at the [New Mexico Institute of Mining and Technology](https://www.nmt.edu/) (New Mexico Tech), where I also work as a graduate researcher and teaching assistant. I hold an M.S. in Mathematics from the University of New Mexico and a B.Sc. in Mathematics from Kwame Nkrumah University of Science and Technology (KNUST) in Ghana.
+## Education and Professional Training
 
-Research
-======
-My research is in numerical methods for partial differential equations. At New Mexico Tech I develop and validate finite-difference and IMEX algorithms in Python and MATLAB for Cahn-Hilliard and phase-field crystal models, comparing their accuracy, convergence, stability and computational cost against benchmark methods. I co-authored a peer-reviewed study in *AIMS Mathematics* comparing a Tri-Harmonic Modified (THM) solver with scalar auxiliary variable (SAV) schemes for the Functionalized Cahn-Hilliard equation. I also build MATLAB workflows for damped wave models.
+* Ph.D. in Mathematics (Applied and Industrial Mathematics), New Mexico Institute of Mining and Technology, 2024-Present.
+* Graduate Researcher and Teaching Assistant, New Mexico Institute of Mining and Technology, 2024-Present.
+* M.S. in Mathematics (Applied Mathematics), University of New Mexico, 2023.
+* Graduate Teaching Assistant, University of New Mexico, 2021-2023.
+* Teaching Assistant, Kwame Nkrumah University of Science and Technology (KNUST), 2020-2021.
+* B.Sc. in Mathematics, Kwame Nkrumah University of Science and Technology (KNUST), 2020.
 
-For my master's thesis at the University of New Mexico, I improved rational approximation of near-to-far propagation kernels for the 3D wave equation using the Alpert-Greengard-Hagstrom algorithm.
+## Research Areas of Interest
 
-Data science
-======
-Alongside my research, I work on statistical modeling and predictive analytics with reproducible workflows in Python, R and MATLAB. Recent projects include time-series forecasting of housing prices and image segmentation with geometric feature extraction (see [Projects](/portfolio/)). Before graduate school, I spent several seasons as a research and quality control intern at the Ghana Cocoa Board (COCOBOD), analyzing agricultural data and supporting field-experiment design.
+Numerical Methods for PDEs, Phase-Field Models (Cahn-Hilliard and Phase-Field Crystal), Finite-Difference, Spectral and IMEX Time Stepping, Convergence and Stability Analysis, Rational Approximation and Wave Propagation, Statistical Modeling and Forecasting.
 
-Teaching
-======
-I have taught and supported undergraduate mathematics courses at New Mexico Tech, the University of New Mexico and KNUST, from pre-calculus through multivariable calculus, differential equations and applied linear algebra (see [Teaching](/teaching/)).
+## About Me
 
-Interests
-======
-* Numerical methods for PDEs (finite-difference, spectral and IMEX schemes)
-* Phase-field models (Cahn-Hilliard, phase-field crystal)
-* Rational approximation and wave propagation
-* Statistical modeling, forecasting and model validation
+I am a Ph.D. student at New Mexico Tech, where I develop and validate finite-difference and IMEX algorithms in Python and MATLAB for Cahn-Hilliard and phase-field crystal models. I co-authored a peer-reviewed study in *AIMS Mathematics* comparing a Tri-Harmonic Modified (THM) solver with scalar auxiliary variable (SAV) schemes. For my master's thesis at the University of New Mexico, I improved rational approximation of near-to-far propagation kernels for the 3D wave equation. I also work on statistical modeling and predictive analytics in Python, R and MATLAB.
+
+## Publications
+
+* Orizaga, S., Ifeacho, O., & Owusu, S. (2024). [On an efficient numerical procedure for the Functionalized Cahn-Hilliard equation](https://doi.org/10.3934/math.20241010). *AIMS Mathematics*, 9(8), 20773-20792.
+* Owusu, S. (2024). [Improved rational approximation of near-to-far propagation kernels for the wave equation](https://digitalrepository.unm.edu/math_etds/211/). Master's Thesis, University of New Mexico.
+
+## Find Me Online
+
+[Google Scholar](https://scholar.google.com/citations?user=GcbOf5QAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Sampson-Owusu) · [LinkedIn](https://www.linkedin.com/in/sowusu32) · [GitHub](https://github.com/sowusu32) · [CV](/cv/)

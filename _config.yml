@@ -23,7 +23,7 @@ repository               : "sowusu32/sowusu32.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Sampson Owusu"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student in Applied and Industrial Mathematics. Numerical methods, statistical modeling, and data science."
