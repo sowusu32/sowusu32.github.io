@@ -29,6 +29,10 @@ Research experience
   * Analyzed agricultural datasets on hand pollination and pruning in the Quality Control Division, applying mathematical and statistical modeling to crop-yield and resource-allocation questions
   * Supported field-experiment design, standardized data-collection protocols and quality-control procedures
 
+Current research (work in progress)
+======
+* **Damped Wave Model of the Lightning Return Stroke**, with Dr. Saulo Orizaga, New Mexico Tech, 2026 to present. Ongoing work on an analytical Fourier-series solution of the damped wave (telegrapher's) equation for the lightning channel potential, implemented in MATLAB and checked against exact solutions. Not yet published.
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
