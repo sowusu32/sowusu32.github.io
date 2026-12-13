@@ -29,9 +29,9 @@ Numerical Methods for PDEs, Phase-Field Models (Cahn-Hilliard and Phase-Field Cr
 
 ## Current Research
 
-**Damped Wave Model of the Lightning Return Stroke** (work in progress with Dr. Saulo Orizaga)
+**Damped Wave Model of the Lightning Return Stroke** (current work in progress with Dr. Saulo Orizaga, not yet published)
 
-I model the lightning return stroke, the wave that travels up a lightning channel after it touches the ground, with a damped wave equation derived from the telegrapher's equations. I solve it analytically as a Fourier series in MATLAB, verify the solution against two exact solutions, and use it to explain a spurious peak in an earlier computation and to study how channel resistance and rise time control how far the channel is neutralized. [Read the abstract](/portfolio/damped-wave-lightning-return-stroke/).
+I am currently modeling the lightning return stroke, the wave that travels up a lightning channel after it touches the ground, with a damped wave equation derived from the telegrapher's equations. I am solving it analytically as a Fourier series in MATLAB, checking the solution against exact solutions, and using it to understand a spurious peak in an earlier computation and to study how channel resistance and rise time control how far the channel is neutralized. [Read the abstract](/portfolio/damped-wave-lightning-return-stroke/).
 
 ## About Me
 

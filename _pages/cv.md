@@ -29,6 +29,10 @@ Research experience
   * Analyzed agricultural datasets on hand pollination and pruning in the Quality Control Division, applying mathematical and statistical modeling to crop-yield and resource-allocation questions
   * Supported field-experiment design, standardized data-collection protocols and quality-control procedures
 
+Current research (work in progress)
+======
+* **Damped Wave Model of the Lightning Return Stroke**, with Dr. Saulo Orizaga, New Mexico Tech, 2026 to present. Ongoing work on an analytical Fourier-series solution of the damped wave (telegrapher's) equation for the lightning channel potential, implemented in MATLAB and checked against exact solutions. Not yet published.
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
@@ -37,7 +41,6 @@ Publications
 
 Projects
 ======
-* **Damped Wave Model of the Lightning Return Stroke**, ongoing research with Dr. Saulo Orizaga, New Mexico Tech, 2026. Analytical Fourier-series solution of the damped wave (telegrapher's) equation for the lightning channel potential, implemented in MATLAB and verified against exact solutions.
 * **Time-Series Forecasting & Model Validation (R)**, New Mexico Tech, Fall 2026. An AR(1) model of annual changes in the Albuquerque Housing Price Index achieved about 34% lower RMSE than a random-walk baseline on held-out years (2006-2019).
 * **Image Processing & Geometric Feature Extraction (MATLAB)**, New Mexico Tech, Fall 2026. Segmentation and rule-based shape classification using Otsu thresholding, morphological filtering and region properties.
 
